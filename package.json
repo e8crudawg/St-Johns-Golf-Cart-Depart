@@ -2,6 +2,7 @@
   "name": "golf-departure-expo",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://e8crudawg.github.io/St-Johns-Golf-Cart-Depart",
   "main": "node_modules/expo/AppEntry.js",
   "homepage": "https://<your-username>.github.io/<repo-name>",
   "scripts": {
