@@ -2,18 +2,17 @@
   "name": "golf-departure-expo",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://e8crudawg.github.io/St-Johns-Golf-Cart-Depart",
+  "homepage": "/St-Johns-Golf-Cart-Depart",
   "main": "node_modules/expo/AppEntry.js",
-  "homepage": "https://<your-username>.github.io/<repo-name>",
-  "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web",
-    "build:web": "expo build:web",
-    "predeploy": "npm run build:web",
-    "deploy": "gh-pages --nojekyll -d web-build"
-  },
+"scripts": {
+  "start": "expo start",
+  "android": "expo start --android",
+  "ios": "expo start --ios",
+  "web": "expo start --web",
+  "build:web": "expo export:web",
+  "predeploy": "npm run build:web",
+  "deploy": "gh-pages --nojekyll -d web-build"
+},
   "dependencies": {
     "@expo/webpack-config": "^19.0.0",
     "expo": "^49.0.0",
